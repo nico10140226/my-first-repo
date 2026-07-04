@@ -2,7 +2,7 @@
 
 A tiny math utility library.
 
-## Instalation
+## Installation
 
 No installation needed. Just require the module:
 

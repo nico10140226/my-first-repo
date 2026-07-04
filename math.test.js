@@ -5,3 +5,7 @@ const { add, subtract } = require('./math');
 test('add adds two numbers', () => {
   assert.strictEqual(add(2, 3), 5);
 });
+
+test('subtract subtracts two numbers', () => {
+  assert.strictEqual(subtract(5, 2), 3);
+});
